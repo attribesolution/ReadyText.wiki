@@ -4,7 +4,7 @@
 | Expected Load | 0-50   | 51-100 | 100+  | 100+           |
 | Price/month   | 5000   | 8000   | 11000 | 10000          |
 | SMS           | 3000   | 7000   | 12000 | 12000          |
-| Bulk SMS      | X      | X      | X     | 100,0000       |
+| Bulk SMS      | X      | X      | X     | 100,000        |
 
 # Bulk SMS
 | Price (Rs)  | Total SMS     |
